@@ -1,0 +1,24 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Skill workspace (local testing artifacts)
+*-workspace/
+iteration-*/
+
+# Packaged skills (rebuild from source)
+# Uncomment the next line if you want contributors to rebuild from source
+# *.skill
